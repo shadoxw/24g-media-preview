@@ -1,0 +1,6 @@
+# https://24gmedia.ae/robots.txt
+# Everything public is open to search engines and AI answer crawlers.
+User-agent: *
+Allow: /
+
+Sitemap: https://24gmedia.ae/sitemap.xml
